@@ -1,7 +1,7 @@
 # STEP&HOP PLATFORM PRIVACY POLICY
 
-**Last Updated:** 22-December-2025  
-**Effective Date:** 22-December-2025
+**Last Updated:** 23-December-2025  
+**Effective Date:** 23-December-2025
 
 This Privacy Policy explains how OWLHOP VENTURES PRIVATE LIMITED ("Company", "we", "us", "our") collects, uses, stores, shares, and protects information when you use any of our applications, websites, or services under the brand name "Step&Hop" or "SNH" or "stepnhop" (collectively, the "Platform").
 
