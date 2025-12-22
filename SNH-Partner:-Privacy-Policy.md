@@ -1,28 +1,259 @@
+# STEP&HOP PLATFORM PRIVACY POLICY
 
-1. **What data is collected:**
-   - Camera images/photos
-   - Location data
-   - Audio recordings
-   - Phone numbers
-   - Name of business
-   - Proof of identity
-   - Proof of business
+**Last Updated:** 22-December-2025  
+**Effective Date:** 22-December-2025
 
-2. **How data is used:**
-   - Why camera is needed : we help users to use their camera to upload photos of their products that they would like to sell.
-   - Why location is needed : we help users to share the location of their business
-   - Why microphone is needed : we help users to upload a recorded description of their products 
-   - Why phone access is needed : we help users to make calls to Step&Hop helpdesk or to call any buyer making transaction on the platform
+This Privacy Policy explains how OWLHOP VENTURES PRIVATE LIMITED ("Company", "we", "us", "our") collects, uses, stores, shares, and protects information when you use any of our applications, websites, or services under the brand name "Step&Hop" or "SNH" or "stepnhop" (collectively, the "Platform").
 
-3. **Data storage and sharing:**
-   - Where data is stored : we store information captured using Google's Firebase services
-   - Who has access : authenticated and authorized administrators have access to the information; some information may be shared with transacting users   on the platform as outlined below: 
-      * Photos: photos of products will be available to purchasers on the platform. The photos will be reviewed by administrators of the platform before they are available for viewing.
-      * Location: location may be shared with purchasers to help them locate the business.
-      * Product description: Audio recordings will not be stored but will be translated by AI to textual descriptions which will be stored in our database. Once again the descriptions will be reviewed by administrators before they are available for viewing.
-   - Third-party services: We use services from Google Firebase, Google Cloud, and Sarvam AI.
+This Policy applies to all Platform applications, including but not limited to:
 
-4. **User rights:**
-   - How to access their data: users can view their business related information in Profile screen.
-   - How to delete their data: users can call Step&Hop customer care to disable their account and delete their data permanently. They can also choose to go offline or mark themselves inactive on the platform.
-   - Contact information for privacy concerns
+- **Step&Hop:** Step&Hop Consumer App
+- **SNH Partner:** Step&Hop Supplier App
+- **Admin / Operations Interfaces**
+
+By using the Platform, you agree to the collection and use of information as described in this Policy.
+
+---
+
+## 1. WHO THIS POLICY APPLIES TO
+
+This Policy applies to:
+
+- Individual users (buyers/customers)
+- Businesses and suppliers
+- Authorized administrators and operators
+
+All users must be 18 years or older and have legal capacity to use the Platform.
+
+---
+
+## 2. INFORMATION WE COLLECT
+
+We collect information necessary to operate a trusted, transaction-enabled platform.
+
+### 2.1 Personal & Business Information
+
+- Name (individual or business name)
+- Phone number
+- Email address (optional)
+- Business details
+- Proof of identity
+- Proof of business ownership or registration
+
+### 2.2 Camera Images / Photos
+
+- Product images uploaded by users or suppliers
+- Images submitted for verification, returns, or issue resolution
+
+**Purpose:**  
+To enable product listings, verification, and transaction support.
+
+### 2.3 Location Data
+
+- Business address
+- Location selected on maps
+- Geographic coordinates (latitude/longitude)
+
+**Purpose:**  
+To help buyers locate businesses and enable location-based discovery and delivery.
+
+### 2.4 Audio Recordings (Microphone Access)
+
+- Users may record audio descriptions of products
+
+**Important Clarification:**  
+Audio recordings are not stored permanently.  
+They are:
+
+1. Temporarily processed using AI to generate text descriptions
+2. Converted into text
+3. Discarded after processing
+
+Only the text description is stored.
+
+### 2.5 Phone Access
+
+- Used to enable:
+  - Calls to Step&Hop customer support
+  - Calls between buyers and sellers during transactions
+
+Phone numbers are not publicly displayed.
+
+### 2.6 Usage, Analytics & Technical Data
+
+- App usage patterns
+- Search queries
+- Login timestamps
+- Device and crash information
+- Performance metrics
+
+**Purpose:**  
+To improve functionality, stability, and user experience.
+
+---
+
+## 3. HOW WE USE YOUR INFORMATION
+
+We use collected information to:
+
+- Create and manage user and business accounts
+- Enable product listings and transactions
+- Facilitate communication between buyers and sellers
+- Verify identity and prevent fraud
+- Provide customer support
+- Improve platform features and performance
+- Comply with legal and regulatory obligations
+
+---
+
+## 4. CONTENT REVIEW & VISIBILITY
+
+To maintain trust and safety:
+
+- Product photos and descriptions may be reviewed by authorized administrators before being made visible
+- Review is performed to prevent fraud, misuse, or policy violations
+
+**Visibility on the Platform:**
+
+| Data | Visibility |
+|------|------------|
+| Product photos | Visible to buyers |
+| Business location | May be visible to buyers |
+| Product descriptions | Visible after review |
+| Phone number | Shared only to enable transaction communication |
+
+---
+
+## 5. DATA STORAGE & SECURITY
+
+### 5.1 Where Data Is Stored
+
+We store data using Google Firebase and Google Cloud Platform services.
+
+### 5.2 Security Measures
+
+We implement:
+
+- Secure authentication
+- Encrypted data transmission
+- Role-based access controls
+- Restricted administrative access
+
+No system is completely secure, but we take reasonable steps to protect your data.
+
+---
+
+## 6. THIRD-PARTY SERVICES
+
+We use trusted third-party service providers, including:
+
+- Google Firebase (Authentication, Database, Storage, Analytics, Crash Reporting)
+- Google Cloud Platform
+- Google Maps
+- Sarvam AI (Audio-to-text processing)
+
+These providers process data only for service delivery purposes and under contractual confidentiality obligations.
+
+---
+
+## 7. DATA SHARING
+
+We do not sell personal data.
+
+Data may be shared:
+
+- Between transacting users as required to complete transactions
+- With service providers strictly for platform operations
+- When required by law or legal process
+
+---
+
+## 8. DATA RETENTION
+
+- Data is retained while the account is active
+- Users may:
+  - Go offline
+  - Mark themselves inactive
+- Upon permanent account deletion:
+  - Data is deleted or anonymized
+  - Some records may be retained where legally required
+
+---
+
+## 9. USER RIGHTS
+
+Subject to applicable law, users have the right to:
+
+### 9.1 Access & Update
+
+- View and update business and profile information via the App
+
+### 9.2 Delete Data
+
+- Request permanent deletion by contacting customer support
+- Disable account or mark inactive at any time
+
+### 9.3 Withdraw Consent
+
+- Withdraw consent for optional features
+- Withdrawal of essential permissions may limit functionality
+
+---
+
+## 10. PERMISSIONS DISCLOSURE
+
+Our apps may request the following permissions:
+
+| Permission | Purpose |
+|------------|---------|
+| Camera | Upload product photos |
+| Location | Share business location |
+| Microphone | Record product descriptions |
+| Phone | Call support or transact |
+
+Permissions are requested only when needed and can be managed via device settings.
+
+---
+
+## 11. COMMUNICATIONS & DND CONSENT (INDIA)
+
+By providing your mobile number, you consent to receive communications via SMS, calls, WhatsApp, or push notifications even if registered under DND/NCPR, for service, transaction, and support purposes.
+
+You may opt out of non-essential communications.
+
+---
+
+## 12. CHILDREN'S PRIVACY
+
+Step&Hop does not knowingly collect data from individuals under 18.
+
+Accounts found to belong to minors may be terminated.
+
+---
+
+## 13. CHANGES TO THIS PRIVACY POLICY
+
+We may update this Policy from time to time.
+
+- The "Last Updated" date will be revised
+- Material changes may require re-acceptance
+- Continued use constitutes acceptance of updates
+
+---
+
+## 14. COMPLIANCE WITH LAWS
+
+This Policy is designed to comply with:
+
+- India Digital Personal Data Protection Act (DPDP)
+- Applicable consumer protection laws
+
+---
+
+## 15. CONTACT US
+
+For privacy concerns, data requests, or questions:
+
+- 📧 **Email:** founders.desk@stepnhop.com
+- 📞 **Customer Support:** +91-40-41892729
+- 📍 **Address:** Hyderabad, India
