@@ -8,7 +8,7 @@ This Privacy Policy explains how OWLHOP VENTURES PRIVATE LIMITED ("Company", "we
 This Policy applies to all Platform applications, including but not limited to:
 
 - **Step&Hop:** Step&Hop Consumer App
-- **SNH Partner:** Step&Hop Supplier App
+- **S&H Partner:** Step&Hop Supplier App
 - **Admin / Operations Interfaces**
 
 By using the Platform, you agree to the collection and use of information as described in this Policy.
