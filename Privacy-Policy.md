@@ -182,8 +182,8 @@ Data may be shared:
   - Some records may be retained where legally required
 
 For details on data retention, please refer to:
-https://github.com/sam2code/SNH_Public/wiki/Supplier-Account-Deletion
-https://github.com/sam2code/SNH_Public/wiki/User-Account-Deletion
+- https://github.com/sam2code/SNH_Public/wiki/Supplier-Account-Deletion
+- https://github.com/sam2code/SNH_Public/wiki/User-Account-Deletion
 
 ---
 
@@ -201,8 +201,8 @@ Subject to applicable law, users have the right to:
 - Disable account or mark inactive at any time
 
 For details refer to:
-https://github.com/sam2code/SNH_Public/wiki/Supplier-Account-Deletion
-https://github.com/sam2code/SNH_Public/wiki/User-Account-Deletion
+- https://github.com/sam2code/SNH_Public/wiki/Supplier-Account-Deletion
+- https://github.com/sam2code/SNH_Public/wiki/User-Account-Deletion
 
 ### 9.3 Withdraw Consent
 
