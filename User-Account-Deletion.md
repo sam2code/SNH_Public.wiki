@@ -40,7 +40,7 @@ graph TD
     H --> I[Logged Out & Redirected to Login]
 ```
 
-## What Happens to My Data?
+## What Happens to Your Data?
 
 When you delete your account, we strictly follow privacy policies to ensure your data is handled correctly:
 
