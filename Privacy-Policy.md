@@ -19,8 +19,8 @@ By using the Platform, you agree to the collection and use of information as des
 
 This Policy applies to:
 
-- Individual users (buyers/customers)
-- Businesses and suppliers
+- Individual users (buyers/customers/consumers)
+- Businesses (suppliers)
 - Authorized administrators and operators
 
 All users must be 18 years or older and have legal capacity to use the Platform.
@@ -34,11 +34,13 @@ We collect information necessary to operate a trusted, transaction-enabled platf
 ### 2.1 Personal & Business Information
 
 - Name (individual or business name)
+- Data of Birth of individuals (optional)
 - Phone number
 - Email address (optional)
 - Business details
-- Proof of identity
+- Proof of identity for businesses
 - Proof of business ownership or registration
+- Banking information of businesses
 
 ### 2.2 Camera Images / Photos
 
@@ -50,7 +52,7 @@ To enable product listings, verification, and transaction support.
 
 ### 2.3 Location Data
 
-- Business address
+- Address (individual or business)
 - Location selected on maps
 - Geographic coordinates (latitude/longitude)
 
@@ -59,7 +61,7 @@ To help buyers locate businesses and enable location-based discovery and deliver
 
 ### 2.4 Audio Recordings (Microphone Access)
 
-- Suppliers may record audio descriptions of products
+- Businesses may record audio descriptions of products
 
 **Important Clarification:**  
 Audio recordings are not stored permanently.  
@@ -75,7 +77,7 @@ Only the text description is stored.
 
 - Used to enable:
   - Calls to Step&Hop customer support
-  - Calls between users (buyers) and sellers during transactions
+  - Calls between individuals (buyers) and businesses (suppliers) during transactions
 
 Phone numbers are not publicly displayed.
 
@@ -180,7 +182,8 @@ Data may be shared:
   - Some records may be retained where legally required
 
 For details on data retention, please refer to:
-
+https://github.com/sam2code/SNH_Public/wiki/Supplier-Account-Deletion
+https://github.com/sam2code/SNH_Public/wiki/User-Account-Deletion
 ---
 
 ## 9. USER RIGHTS
@@ -197,6 +200,8 @@ Subject to applicable law, users have the right to:
 - Disable account or mark inactive at any time
 
 For details refer to:
+https://github.com/sam2code/SNH_Public/wiki/Supplier-Account-Deletion
+https://github.com/sam2code/SNH_Public/wiki/User-Account-Deletion
 
 ### 9.3 Withdraw Consent
 
