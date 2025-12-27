@@ -1,6 +1,6 @@
 # How to Delete Your Account?
 
-**Note:** This application is intended exclusively for users/consumers in **India** who wish to transact with suppliers onboarded onto our Step&Hop platform.
+**Note:** The Step&Hop user application is intended exclusively for users or consumers in **India** who wish to transact with suppliers onboarded onto our Step&Hop platform. We do not allow onboarding of users from any other country.
 
 We value your privacy and control over your data. If you wish to delete your account from our application, please follow the simple steps below. This process is permanent and will remove your personal information from our active records.
 
