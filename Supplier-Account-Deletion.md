@@ -1,4 +1,4 @@
-# User Guide: Account Deletion Request
+# Account Deletion Request Guide
 
 ## Overview
 This guide explains how to request the deletion of your Step&Hop supplier account using the Helpdesk calling option. Please read the important warnings below before proceeding, as account deletion is a permanent action with significant implications for your business data and operations.
