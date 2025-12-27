@@ -42,7 +42,7 @@ We collect information necessary to operate a trusted, transaction-enabled platf
 
 ### 2.2 Camera Images / Photos
 
-- Product images uploaded by users or suppliers
+- Product images uploaded by suppliers
 - Images submitted for verification, returns, or issue resolution
 
 **Purpose:**  
@@ -59,7 +59,7 @@ To help buyers locate businesses and enable location-based discovery and deliver
 
 ### 2.4 Audio Recordings (Microphone Access)
 
-- Users may record audio descriptions of products
+- Suppliers may record audio descriptions of products
 
 **Important Clarification:**  
 Audio recordings are not stored permanently.  
@@ -75,7 +75,7 @@ Only the text description is stored.
 
 - Used to enable:
   - Calls to Step&Hop customer support
-  - Calls between buyers and sellers during transactions
+  - Calls between users (buyers) and sellers during transactions
 
 Phone numbers are not publicly displayed.
 
@@ -128,7 +128,7 @@ To maintain trust and safety:
 
 ### 5.1 Where Data Is Stored
 
-We store data using Google Firebase and Google Cloud Platform services.
+We store data using Google Firebase and Google Cloud Platform services. Our data is stored in asia-south1 region of Google Cloud.
 
 ### 5.2 Security Measures
 
@@ -151,6 +151,7 @@ We use trusted third-party service providers, including:
 - Google Cloud Platform
 - Google Maps
 - Sarvam AI (Audio-to-text processing)
+- EXOTEL API (For telephonic calls with helpdesk and communications between users and suppliers)
 
 These providers process data only for service delivery purposes and under contractual confidentiality obligations.
 
@@ -178,6 +179,8 @@ Data may be shared:
   - Data is deleted or anonymized
   - Some records may be retained where legally required
 
+For details on data retention, please refer to:
+
 ---
 
 ## 9. USER RIGHTS
@@ -190,8 +193,10 @@ Subject to applicable law, users have the right to:
 
 ### 9.2 Delete Data
 
-- Request permanent deletion by contacting customer support
+- Request permanent deletion by contacting customer support or self-serve by using options available in user app
 - Disable account or mark inactive at any time
+
+For details refer to:
 
 ### 9.3 Withdraw Consent
 
