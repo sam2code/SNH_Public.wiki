@@ -1,4 +1,4 @@
-# How to Delete Your Account
+# How to Delete Your Account?
 
 We value your privacy and control over your data. If you wish to delete your account from our application, please follow the simple steps below. This process is permanent and will remove your personal information from our active records.
 
