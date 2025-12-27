@@ -184,6 +184,7 @@ Data may be shared:
 For details on data retention, please refer to:
 https://github.com/sam2code/SNH_Public/wiki/Supplier-Account-Deletion
 https://github.com/sam2code/SNH_Public/wiki/User-Account-Deletion
+
 ---
 
 ## 9. USER RIGHTS
