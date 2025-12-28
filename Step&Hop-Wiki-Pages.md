@@ -1,12 +1,12 @@
 **Welcome to our wiki!**
 
-#About Step&Hop 
+# About Step&Hop 
 
 In an increasingly digital and competitive world, “Step&Hop” was created with one clear purpose — **to empower local businesses and amplify their unique value propositions through the power of technology**.
 
 For generations, local businesses have been the heartbeat of communities — offering authenticity, craftsmanship, and personalized service that large corporations often overlook. Yet, in the modern age of convenience-driven commerce, many of these businesses struggle to reach the visibility they deserve. Step&Hop bridges this gap by providing a digital ecosystem where local entrepreneurs can thrive, connect, and grow.
 
-##Our Mission
+## Our Mission
 
 To digitally empower local enterprises by giving them the tools, technology, and visibility needed to compete in today’s online economy — while preserving their authenticity and connection to the community.
 
@@ -24,7 +24,7 @@ Build meaningful connections with customers who value local craftsmanship and su
 
 Compete effectively without losing what makes them unique — their story, their people, and their community impact.
 
-##Our Vision
+## Our Vision
 
 To become the go-to digital destination for local commerce, where authenticity meets innovation, and where technology becomes a bridge — not a barrier — between small businesses and modern consumers.
 
@@ -34,7 +34,7 @@ Supporting local businesses means supporting people, stories, and communities. S
 
 
 
-##Platform Policies & Guidelines
+## Platform Policies & Guidelines
 
 This wiki contains all the rules, policies, guidelines, and operational procedures governing the use of the Platform and its services. These policies are designed to ensure a safe, transparent, and reliable experience for all users, including consumers, suppliers, and partners.
 
