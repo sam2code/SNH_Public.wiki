@@ -2,15 +2,15 @@
 
 ## Overview
 
-The Supplier Wallet is a **payables account** system used by Owlhop to manage financial transactions with suppliers. It serves as an accounting mechanism to track money owed to suppliers and money that suppliers owe to the platform.
+The Supplier Wallet is a **payables account** system used by Step&Hop to manage financial transactions with suppliers. It serves as an accounting mechanism to track money owed to suppliers and money that suppliers owe to the platform.
 
-**Important:** The Supplier Wallet is **NOT a cash transaction wallet** like a bank account. Suppliers cannot directly deposit or withdraw money from it. All transactions are processed through the Owlhop platform by authorized administrators or automated systems.
+**Important:** The Supplier Wallet is **NOT a cash transaction wallet** like a bank account. Suppliers cannot directly deposit or withdraw money from it. All transactions are processed through the Step&Hop platform by authorized administrators or automated systems.
 
 ---
 
 ## What is the Supplier Wallet?
 
-The Supplier Wallet is a digital account that tracks the financial balance between Owlhop and each supplier. It functions as a **payables ledger** where:
+The Supplier Wallet is a digital account that tracks the financial balance between Step&Hop and each supplier. It functions as a **payables ledger** where:
 
 - **Credits** = Money added to the wallet (increases balance)
 - **Debits** = Money removed from the wallet (decreases balance)
