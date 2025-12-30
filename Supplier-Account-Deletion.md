@@ -78,7 +78,7 @@ Follow these steps to reach the Helpdesk:
 
 ### 4. Financial Obligations
 *   **Outstanding Payments**: You must settle any outstanding payments or receivables due to Step&Hop platform before the account can be closed.
-*   **Closure Fee**: An **account closure fee** may be charged by the platform to process the closing of your online business account.
+*   **Closure Fee**: An **account closure fee** of Rs. 150 will be charged by the platform to process the closing of your online business account if the account is more than a month old and is under an extended Free membership.
 
 ## The Deletion Process
 
