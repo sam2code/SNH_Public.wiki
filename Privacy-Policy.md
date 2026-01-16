@@ -1,128 +1,136 @@
-# STEP&HOP PLATFORM PRIVACY POLICY
+# STEP&HOP PLATFORM PRIVACY POLICY (INDIA ONLY)
 
-**Last Updated:** 28-December-2025  
-**Effective Date:** 23-December-2025
+**Last Updated:** 16 January 2026 
+**Effective Date:** 23 December 2025  
 
-This Privacy Policy explains how OWLHOP VENTURES PRIVATE LIMITED ("Company", "we", "us", "our") collects, uses, stores, shares, and protects information when you use any of our applications, websites, or services under the brand name "Step&Hop" or "SNH" or "stepnhop" (collectively, the "Platform").
+This Privacy Policy explains how **OWLHOP VENTURES PRIVATE LIMITED** (“Company”, “we”, “us”, “our”) collects, uses, stores, shares, and protects information when you use any of our applications, websites, or services operated under the brand names **Step&Hop**, **SNH**, or **stepnhop** (collectively, the “Platform”).
 
-This Policy applies to all Platform applications, including but not limited to:
+---
 
-- **Step&Hop:** Step&Hop Consumer App
-- **S&H Partner:** Step&Hop Supplier App
-- **Admin / Operations Interfaces**
+## IMPORTANT SCOPE NOTICE – INDIA ONLY
 
-By using the Platform, you agree to the collection and use of information as described in this Policy.
+⚠️ **This Platform is intended exclusively for use within India.**
+
+This Privacy Policy applies **only** to:
+- Users located in **India**
+- Suppliers, businesses, and partners **operating in India**
+- Transactions conducted **within India**
+- Administrative and operational access exercised from India
+
+The Platform is **not directed at**, does **not target**, and is **not intended for** individuals or businesses located outside India. If you are accessing the Platform from outside India, you should not use the Platform.
 
 ---
 
 ## 1. WHO THIS POLICY APPLIES TO
 
 This Policy applies to:
+- Individual users (buyers, customers, or consumers) located in India
+- Businesses and suppliers registered and operating in India
+- Authorized administrators and operational personnel based in India
 
-- Individual users (buyers/customers/consumers)
-- Businesses (suppliers)
-- Authorized administrators and operators
-
-All users must be 18 years or older and have legal capacity to use the Platform.
+All users must be **18 years or older** and have the legal capacity to enter into binding agreements under Indian law.
 
 ---
 
 ## 2. INFORMATION WE COLLECT
 
-We collect information necessary to operate a trusted, transaction-enabled platform.
+We collect information strictly necessary to operate a secure, transaction-enabled platform within India.
 
 ### 2.1 Personal & Business Information
-
 - Name (individual or business name)
-- Data of Birth of individuals (optional)
-- Phone number
+- **Date of Birth** (individuals – optional)
+- Phone number (India-based)
 - Email address (optional)
 - Business details
-- Proof of identity for businesses
+- Proof of identity of authorized business representatives
 - Proof of business ownership or registration
-- Banking information of businesses
+- Business banking information (India-based accounts)
+
+---
 
 ### 2.2 Camera Images / Photos
-
 - Product images uploaded by suppliers
 - Images submitted for verification, returns, or issue resolution
 
 **Purpose:**  
-To enable product listings, verification, and transaction support.
+To enable product listings, verification, and transaction support within India.
+
+---
 
 ### 2.3 Location Data
-
-- Address (individual or business)
+- Address (individual or business within India)
 - Location selected on maps
-- Geographic coordinates (latitude/longitude)
+- Geographic coordinates (latitude and longitude)
 
 **Purpose:**  
-To help buyers locate businesses and enable location-based discovery and delivery.
+To enable business discovery, logistics, and delivery services within India.
+
+---
 
 ### 2.4 Audio Recordings (Microphone Access)
 
-- Businesses may record audio descriptions of products
+Businesses may record audio descriptions of products.
 
 **Important Clarification:**  
-Audio recordings are not stored permanently.  
-They are:
-
+Audio recordings are **not stored permanently**. They are:
 1. Temporarily processed using AI to generate text descriptions
 2. Converted into text
-3. Discarded after processing
+3. Discarded immediately after processing  
 
-Only the text description is stored.
+Only the generated text description is stored.
+
+---
 
 ### 2.5 Phone Access
+Used to enable:
+- Calls to Step&Hop customer support in India
+- Calls between buyers and suppliers within India during transactions
 
-- Used to enable:
-  - Calls to Step&Hop customer support
-  - Calls between individuals (buyers) and businesses (suppliers) during transactions
+Phone numbers are **not publicly displayed**.
 
-Phone numbers are not publicly displayed.
+---
 
 ### 2.6 Usage, Analytics & Technical Data
-
 - App usage patterns
 - Search queries
 - Login timestamps
-- Device and crash information
+- Device, crash, and diagnostic data
 - Performance metrics
 
 **Purpose:**  
-To improve functionality, stability, and user experience.
+To improve platform functionality, stability, security, and user experience for India-based users.
 
 ---
 
 ## 3. HOW WE USE YOUR INFORMATION
 
 We use collected information to:
-
-- Create and manage user and business accounts
+- Create and manage user and business accounts in India
 - Enable product listings and transactions
 - Facilitate communication between buyers and sellers
 - Verify identity and prevent fraud
 - Provide customer support
 - Improve platform features and performance
-- Comply with legal and regulatory obligations
+- Comply with Indian legal and regulatory obligations
 
 ---
 
 ## 4. CONTENT REVIEW & VISIBILITY
 
-To maintain trust and safety:
+To maintain trust and safety on the Platform:
+- Product photos and descriptions may be reviewed by authorized administrators before publication
+- Reviews are conducted to prevent fraud, misuse, and policy violations
 
-- Product photos and descriptions may be reviewed by authorized administrators before being made visible
-- Review is performed to prevent fraud, misuse, or policy violations
-
-**Visibility on the Platform:**
+### Platform Visibility
 
 | Data | Visibility |
 |------|------------|
 | Product photos | Visible to buyers |
 | Business location | May be visible to buyers |
 | Product descriptions | Visible after review |
-| Phone number | Shared only to enable transaction communication |
+| Phone number | Shared only for transaction-related communication |
+
+Administrative access is **role-based, logged, and restricted** to authorized personnel.
 
 ---
 
@@ -130,134 +138,118 @@ To maintain trust and safety:
 
 ### 5.1 Where Data Is Stored
 
-We store data using Google Firebase and Google Cloud Platform services. Our data is stored in asia-south1 region of Google Cloud.
+Primary data storage is hosted using **Google Firebase** and **Google Cloud Platform**, with servers located in the **asia-south1 (India)** region.
+
+Certain authorized service providers may process data from other jurisdictions **only for technical support or service delivery**, subject to contractual safeguards and applicable Indian law.
+
+---
 
 ### 5.2 Security Measures
 
-We implement:
-
-- Secure authentication
+We implement appropriate technical and organizational safeguards, including:
+- Secure authentication mechanisms
 - Encrypted data transmission
 - Role-based access controls
 - Restricted administrative access
+- Continuous monitoring and audit logging
 
-No system is completely secure, but we take reasonable steps to protect your data.
+No system is completely secure; however, we take reasonable steps to protect your data.
 
 ---
 
 ## 6. THIRD-PARTY SERVICES
 
 We use trusted third-party service providers, including:
-
-- Google Firebase (Authentication, Database, Storage, Analytics, Crash Reporting)
+- Google Firebase (authentication, database, storage, analytics, crash reporting)
 - Google Cloud Platform
 - Google Maps
-- Sarvam AI (Audio-to-text processing)
-- EXOTEL API (For telephonic calls with helpdesk and communications between users and suppliers)
+- Sarvam AI (audio-to-text processing)
+- Exotel API (telephonic communications and helpdesk services)
 
-These providers process data only for service delivery purposes and under contractual confidentiality obligations.
+These providers process data only on our instructions and under strict confidentiality and security obligations.
 
 ---
 
 ## 7. DATA SHARING
 
-We do not sell personal data.
+We do **not sell** personal data.
 
 Data may be shared:
-
-- Between transacting users as required to complete transactions
+- Between transacting users within India as required to complete transactions
 - With service providers strictly for platform operations
-- When required by law or legal process
+- When required by Indian law, regulation, or legal process
 
 ---
 
 ## 8. DATA RETENTION
 
-- Data is retained while the account is active
-- Users may:
-  - Go offline
-  - Mark themselves inactive
-- Upon permanent account deletion:
-  - Data is deleted or anonymized
-  - Some records may be retained where legally required
+- Data is retained while an account remains active
+- Users may go offline or mark their account as inactive
 
-For details on data retention, please refer to:
+Upon permanent account deletion:
+- Personal data is deleted or anonymized
+- Certain records may be retained where legally required under Indian law
+
+Detailed retention policies:
 - https://github.com/sam2code/SNH_Public/wiki/Supplier-Account-Deletion
 - https://github.com/sam2code/SNH_Public/wiki/User-Account-Deletion
 
 ---
 
-## 9. USER RIGHTS
+## 9. USER RIGHTS (INDIA)
 
-Subject to applicable law, users have the right to:
-
-### 9.1 Access & Update
-
-- View and update business and profile information via the App
-
-### 9.2 Delete Data
-
-- Request permanent deletion by contacting customer support or self-serve by using options available in user app
-- Disable account or mark inactive at any time
-
-For details refer to:
-- https://github.com/sam2code/SNH_Public/wiki/Supplier-Account-Deletion
-- https://github.com/sam2code/SNH_Public/wiki/User-Account-Deletion
-
-### 9.3 Withdraw Consent
-
+Subject to applicable Indian law, users have the right to:
+- Access and update their personal and business information
+- Request permanent deletion of their account and personal data
 - Withdraw consent for optional features
-- Withdrawal of essential permissions may limit functionality
+
+Withdrawal of essential permissions may limit Platform functionality.
 
 ---
 
 ## 10. PERMISSIONS DISCLOSURE
 
-Our apps may request the following permissions:
-
 | Permission | Purpose |
-|------------|---------|
+|-----------|---------|
 | Camera | Upload product photos |
 | Location | Share business location |
 | Microphone | Record product descriptions |
 | Phone | Call support or transact |
 
-Permissions are requested only when needed and can be managed via device settings.
+Permissions are requested only when required and can be managed via device settings.
 
 ---
 
 ## 11. COMMUNICATIONS & DND CONSENT (INDIA)
 
-By providing your mobile number, you consent to receive communications via SMS, calls, WhatsApp, or push notifications even if registered under DND/NCPR, for service, transaction, and support purposes.
+By providing your mobile number, you consent to receive service-related communications via SMS, calls, WhatsApp, or push notifications, even if registered under DND/NCPR.
 
-You may opt out of non-essential communications.
+You may opt out of **non-essential communications**.
 
 ---
 
-## 12. CHILDREN'S PRIVACY
+## 12. CHILDREN’S PRIVACY
 
-Step&Hop does not knowingly collect data from individuals under 18.
+The Platform does not knowingly collect personal data from individuals under 18 years of age.
 
-Accounts found to belong to minors may be terminated.
+Accounts identified as belonging to minors may be restricted or deleted, and associated data will be handled in accordance with Indian law.
 
 ---
 
 ## 13. CHANGES TO THIS PRIVACY POLICY
 
-We may update this Policy from time to time.
-
-- The "Last Updated" date will be revised
-- Material changes may require re-acceptance
-- Continued use constitutes acceptance of updates
+We may update this Policy periodically.
+- The “Last Updated” date will be revised
+- Material changes may require renewed acceptance
+- Continued use of the Platform constitutes acceptance of updates
 
 ---
 
 ## 14. COMPLIANCE WITH LAWS
 
-This Policy is designed to comply with:
-
-- India Digital Personal Data Protection Act (DPDP)
-- Applicable consumer protection laws
+This Policy is governed by and designed to comply with:
+- **India Digital Personal Data Protection Act (DPDP)**
+- Applicable Indian consumer protection and information technology laws
 
 ---
 
@@ -265,6 +257,7 @@ This Policy is designed to comply with:
 
 For privacy concerns, data requests, or questions:
 
-- 📧 **Email:** founders.desk@stepnhop.com
-- 📞 **Customer Support:** +91-40-41892729
-- 📍 **Address:** Hyderabad, India
+- **Email:** founders.desk@stepnhop.com  
+- **Customer Support:** +91-40-4189-2729  
+- **Address:** Hyderabad, India
+```
