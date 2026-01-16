@@ -1,9 +1,9 @@
 # Account Deletion Request Guide
 
 ## Overview
-This guide explains how to request the deletion of your Step&Hop supplier account using the Helpdesk calling option. Please read the important warnings below before proceeding, as account deletion is a permanent action with significant implications for your business data and operations.
+This guide explains how to request the deletion of your Step&Hop partner or supplier account using the Helpdesk calling option. Please read the important warnings below before proceeding, as account deletion is a permanent action with significant implications for your business data and operations.
 
-**Important**: This application and its services are designed exclusively for suppliers operating in India and for users in India who transact with these suppliers. This policy applies only to Indian suppliers and Indian users.
+**Important**: This application and its services are designed exclusively for partners operating in India and for users in India who transact with these partners. This policy applies only to Indian partners or suppliers and Indian users.
 
 ## How to Request Account Deletion
 
@@ -16,7 +16,7 @@ Follow these steps to reach the Helpdesk:
 ```
 ┌─────────────────────────────────────────────────────────────┐
 │                    STEP 1: Open App                         │
-│                  Launch Step&Hop Supplier App               │
+│                  Launch Step&Hop Partner App                │
 └───────────────────────────┬─────────────────────────────────┘
                             │
                             ▼
@@ -131,14 +131,14 @@ The following data will be **retained securely** for a period of **7 calendar ye
 
 The following sensitive personal information will be **encrypted** and retained for the same 7-year period:
 *   Contact number
-*   Supplier contact name
-*   Supplier contact ID
+*   Partner or supplier contact name
+*   Partner contact ID
 *   Banking information including:
-    *   Supplier bank name
-    *   Supplier bank account number
-    *   Supplier bank account type
+    *   Partner bank name
+    *   Partner bank account number
+    *   Partner bank account type
     *   UPI address
-    *   Supplier IFSC code
+    *   Partner IFSC code
 
 **Note**: Financial and transactional records themselves are not encrypted but are stored securely with strict access controls. Only the specific personal identifiers and banking information listed above are encrypted.
 
@@ -146,14 +146,14 @@ The following sensitive personal information will be **encrypted** and retained 
 
 The following data will be **permanently deleted** and not retained:
 *   Marketing preferences and consent records
-*   Behavioral analytics and usage data (including supplier search analytics, search patterns, and browsing behavior)
+*   Behavioral analytics and usage data (including partner or supplier search analytics, search patterns, and browsing behavior)
 *   Non-essential personal contact information
 *   Profile data not required for legal compliance
 *   Active account credentials and authentication tokens (passwords, session tokens, etc.)
 
 **Note**: 
 *   While active credentials are deleted, login history and authentication logs are retained for security and audit purposes as described above.
-*   While supplier search analytics (search queries, search patterns) are deleted as behavioral data, call analytics related to support and business operations are retained for quality assurance and dispute resolution purposes.
+*   While partner search analytics (search queries, search patterns) are deleted as behavioral data, call analytics related to support and business operations are retained for quality assurance and dispute resolution purposes.
 
 #### How Your Retained Data Is Protected
 
