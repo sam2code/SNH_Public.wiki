@@ -191,7 +191,7 @@ Upon permanent account deletion:
 - Certain records may be retained where legally required under Indian law
 
 Detailed retention policies:
-- https://github.com/sam2code/SNH_Public/wiki/Supplier-Account-Deletion
+- https://github.com/sam2code/SNH_Public/wiki/Partner-Account-Deletion
 - https://github.com/sam2code/SNH_Public/wiki/User-Account-Deletion
 
 ---
