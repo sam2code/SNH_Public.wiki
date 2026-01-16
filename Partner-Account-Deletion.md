@@ -145,15 +145,15 @@ The following sensitive personal information will be **encrypted** and retained 
 #### Encrypted Behavioral Analytics and Usage Data
 
 The following behavioral analytics and usage data, to the extent that it relates to or can be associated with an identifiable partner, supplier, or user, is treated as encrypted personal data and retained for the same seven (7) year period:
-    *   Partner or supplier search analytics
-    *   Search queries, search patterns, and interaction signals
-    *   Browsing behavior and feature usage within the platform
+*   Partner or supplier search analytics
+*   Search queries, search patterns, and interaction signals
+*   Browsing behavior and feature usage within the platform
 
 Such data is retained solely for legitimate business purposes, including:
-    *   Platform performance and functionality improvement
-    *   Security monitoring and fraud prevention
-    *   Business analytics and operational planning
-    *   Compliance, dispute resolution, and audit requirements
+*   Platform performance and functionality improvement
+*   Security monitoring and fraud prevention
+*   Business analytics and operational planning
+*   Compliance, dispute resolution, and audit requirements
 This data is encrypted at rest, subject to strict access controls, and is not used for unauthorized profiling or commercial exploitation.
 
 #### Data That Will Be Deleted
