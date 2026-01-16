@@ -78,7 +78,6 @@ Follow these steps to reach the Helpdesk:
 
 ### 4. Financial Obligations
 *   **Outstanding Payments**: You must settle any outstanding payments or receivables due to Step&Hop platform before the account can be closed.
-*   **Closure Fee**: An **account closure fee** of Rs. 150 will be charged by the platform to process the closing of your online business account if the account is more than a month old and is under an extended Free membership.
 
 ## The Deletion Process
 
@@ -144,7 +143,7 @@ The following sensitive personal information will be **encrypted** and retained 
 
 #### Encrypted Behavioral Analytics and Usage Data
 
-The following behavioral analytics and usage data, to the extent that it relates to or can be associated with an identifiable partner, supplier, or user, is treated as encrypted personal data and retained for the same seven (7) year period:
+The following behavioral analytics and usage data, to the extent that it relates to or can be associated with an identifiable partner, supplier, or user, is treated as encrypted personal data and retained for a two year period:
 *   Partner or supplier search analytics
 *   Search queries, search patterns, and interaction signals
 *   Browsing behavior and feature usage within the platform
@@ -166,7 +165,7 @@ The following data will be **permanently deleted** and not retained:
 
 **Note**: 
 *   While active credentials are deleted, login history and authentication logs are retained for security and audit purposes as described above.
-*   While behavioral analytics related to platform usage are encrypted and retained as described above, call recordings and call analytics related to customer support, quality assurance, training, and dispute resolution may be retained separately in accordance with operational and legal requirements.
+*   While behavioral analytics related to platform usage are encrypted and retained as described above, call recordings and call analytics related to customer support, quality assurance, training, and dispute resolution may be retained separately for a period of 2 years in accordance with operational, customer service compliance, QA, and legal requirements.
 
 #### How Your Retained Data Is Protected
 
@@ -184,6 +183,8 @@ Even after account deletion, you retain certain rights regarding your retained d
 *   **Right to Correction**: You can request correction of inaccurate retained data (subject to legal obligations)
 
 > **Important Policy Notice**: This data retention policy may be updated from time to time in alignment with emerging regulatory requirements and business needs. Please refer to this page for the latest information on data retention and account deletion policies. We recommend checking this page periodically to stay informed about any policy changes.
+
+>**Legal Basis for Retention**: Data retained after account deletion is processed on the basis of legal obligations under applicable laws, legitimate business interests, and the establishment, exercise, or defence of legal claims, as permitted under applicable data protection laws.
 
 ---
 **Need assistance?** Use the "Call Helpdesk" feature in the app to speak with a support representative who can guide you through this process.
