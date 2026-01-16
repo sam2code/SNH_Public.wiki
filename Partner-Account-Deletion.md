@@ -142,18 +142,31 @@ The following sensitive personal information will be **encrypted** and retained 
 
 **Note**: Financial and transactional records themselves are not encrypted but are stored securely with strict access controls. Only the specific personal identifiers and banking information listed above are encrypted.
 
+#### Encrypted Behavioral Analytics and Usage Data
+
+The following behavioral analytics and usage data, to the extent that it relates to or can be associated with an identifiable partner, supplier, or user, is treated as encrypted personal data and retained for the same seven (7) year period:
+    *   Partner or supplier search analytics
+    *   Search queries, search patterns, and interaction signals
+    *   Browsing behavior and feature usage within the platform
+
+Such data is retained solely for legitimate business purposes, including:
+    *   Platform performance and functionality improvement
+    *   Security monitoring and fraud prevention
+    *   Business analytics and operational planning
+    *   Compliance, dispute resolution, and audit requirements
+This data is encrypted at rest, subject to strict access controls, and is not used for unauthorized profiling or commercial exploitation.
+
 #### Data That Will Be Deleted
 
 The following data will be **permanently deleted** and not retained:
-*   Marketing preferences and consent records
-*   Behavioral analytics and usage data (including partner or supplier search analytics, search patterns, and browsing behavior)
+*   Marketing preferences and consent records (after withdrawal, expiry, or legal retention period)
 *   Non-essential personal contact information
 *   Profile data not required for legal compliance
 *   Active account credentials and authentication tokens (passwords, session tokens, etc.)
 
 **Note**: 
 *   While active credentials are deleted, login history and authentication logs are retained for security and audit purposes as described above.
-*   While partner search analytics (search queries, search patterns) are deleted as behavioral data, call analytics related to support and business operations are retained for quality assurance and dispute resolution purposes.
+*   While behavioral analytics related to platform usage are encrypted and retained as described above, call recordings and call analytics related to customer support, quality assurance, training, and dispute resolution may be retained separately in accordance with operational and legal requirements.
 
 #### How Your Retained Data Is Protected
 
