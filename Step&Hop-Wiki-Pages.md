@@ -12,7 +12,7 @@ To digitally empower local enterprises by giving them the tools, technology, and
 
 **What Makes Step&Hop Different?**
 
-Unlike traditional e-commerce giants, Step&Hop isn’t just another platform to sell products. It’s a community-driven marketplace designed to highlight the story, value, and creativity behind every local brand. Each partner on Step&Hop is given equal opportunity to shine — whether they’re a family-owned bakery, a neighborhood bookstore, or an independent fashion designer.
+Unlike traditional e-commerce giants, Step&Hop isn’t just another platform to sell physical goods and products. It’s a community-driven marketplace designed to highlight the story, value, and creativity behind every local brand. Each partner on Step&Hop is given equal opportunity to shine — whether they’re a family-owned bakery, a neighborhood bookstore, or an independent fashion designer.
 
 Through a proven digital commerce model, Step&Hop enables businesses to:
 
