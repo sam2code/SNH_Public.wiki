@@ -46,7 +46,7 @@ graph TD
 
 When you delete your account, we strictly follow privacy policies to ensure your data is handled correctly:
 
-*   **Personal Information (PII)**: Your name, email, phone number, geolocation and detailed address lines (House No, Street) are **permanently deleted**.
+*   **Personal Information (PII)**: Your name, email, phone number, geo-location, and detailed address lines (House No, Street) are **permanently deleted**.
 *   **Audit Compliance**: A minimal record (e.g., Address Line 4) may be encrypted and retained strictly for legal or audit compliance, inaccessible for general use.
 *   **Analytics**: We retain general location data (City, State, Pincode) for statistical analysis. This data is **anonymous** and cannot be traced back to you.
 *   **Account Status**: Your account is marked as "Deleted".
