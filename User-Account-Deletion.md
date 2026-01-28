@@ -6,12 +6,12 @@ We value your privacy and control over your data. If you wish to delete your acc
 
 ## Step-by-Step Guide
 
-### 1. Navigate to Settings
+### 1. Navigate to Other Settings
 1.  Open the app and ensure you are logged in.
-2.  Tap on the **Settings** icon (usually a gear icon ⚙️) located in the side drawer or profile section.
+2.  Tap on the **Other Settings** icon (usually a gear icon ⚙️) located in the side drawer or profile section.
 
 ### 2. Select Account Settings
-1.  In the Settings menu, look for the **"Account"** section.
+1.  In the Other Settings menu, look for the **"Account"** section.
 2.  Tap on the option labeled **"Delete Account"**.
 
 ### 3. Confirm Deletion
@@ -32,7 +32,7 @@ We value your privacy and control over your data. If you wish to delete your acc
 ```mermaid
 graph TD
     A[Start App] --> B[Open Side Menu / Profile]
-    B --> C{Tap Settings ⚙️}
+    B --> C{Tap Other Settings ⚙️}
     C --> D[Locate 'Account' Section]
     D --> E[Tap 'Delete Account' 🗑️]
     E --> F{Confirmation Dialog}
