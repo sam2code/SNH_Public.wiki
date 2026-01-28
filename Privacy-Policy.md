@@ -1,6 +1,6 @@
 # STEP&HOP PLATFORM PRIVACY POLICY (INDIA ONLY)
 
-**Last Updated:** 16 January 2026 
+**Last Updated:** 28 January 2026 
 **Effective Date:** 23 December 2025  
 
 This Privacy Policy explains how **OWLHOP VENTURES PRIVATE LIMITED** (“Company”, “we”, “us”, “our”) collects, uses, stores, shares, and protects information when you use any of our applications, websites, or services operated under the brand names **Step&Hop**, **S&H**, **SNH**, or **stepnhop** (collectively, the “Platform”).
@@ -14,8 +14,8 @@ This Privacy Policy explains how **OWLHOP VENTURES PRIVATE LIMITED** (“Company
 ⚠️ **This Platform is intended exclusively for use within India.**
 
 This Privacy Policy applies **only** to:
-- Users located in **India**
-- Suppliers, businesses, and partners **operating in India**
+- Users (also referred to as buyers, customers, or consumers) located in **India**
+- Businesses (also referred to as suppliers or S&H Partners, when registered) **operating in India**
 - Transactions conducted **within India**
 - Administrative and operational access exercised from India
 
@@ -26,8 +26,8 @@ The Platform is **not directed at**, does **not target**, and is **not intended 
 ## 1. WHO THIS POLICY APPLIES TO
 
 This Policy applies to:
-- Individual users (buyers, customers, or consumers) located in India
-- Businesses and suppliers registered and operating in India
+- Individual users located in India
+- Businesses registered and operating in India
 - Authorized administrators and operational personnel based in India
 
 All users must be **18 years or older** and have the legal capacity to enter into binding agreements under Indian law.
@@ -51,7 +51,7 @@ We collect information strictly necessary to operate a secure, transaction-enabl
 ---
 
 ### 2.2 Camera Images / Photos
-- Product images uploaded by suppliers
+- Product images uploaded by businesses
 - Images submitted for verification, returns, or issue resolution
 
 **Purpose:**  
