@@ -4,6 +4,8 @@
 
 We value your privacy and control over your data. If you wish to delete your account from our application, please follow the simple steps below. This process is permanent and will remove your personal information from our active records.
 
+You may use the Step&Hop app to delete or modify specific data points namely name, email, date of birth, addresses, and geolocation without deleting the account. Your registered phone number cannot be altered or deleted without deleting the account itself.
+
 ## Step-by-Step Guide
 
 ### 1. Navigate to Other Settings
