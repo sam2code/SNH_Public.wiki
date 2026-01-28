@@ -32,7 +32,7 @@ We value your privacy and control over your data. If you wish to delete your acc
 ```mermaid
 graph TD
     A[Start App] --> B[Open Side Menu / Profile]
-    B --> C{Tap Other Settings ⚙️}
+    B --> C{Tap 'Other Settings' ⚙️}
     C --> D[Locate 'Account' Section]
     D --> E[Tap 'Delete Account' 🗑️]
     E --> F{Confirmation Dialog}
