@@ -51,6 +51,6 @@ When you delete your account, we strictly follow privacy policies to ensure your
 *   **Analytics**: We retain general location data (City, State, Pincode) for statistical analysis. This data is **anonymous** and cannot be traced back to you.
 *   **Account Status**: Your account is marked as "Deleted".
 *   **Re-registration**: If you wish to use the app again with the same credentials, you will be treated as a **new user**. You will need to complete the registration process and accept the Terms & Conditions again.
-*   **History Lost**: Please note that **all transaction history** from before the deletion will be permanently lost and cannot be restored upon re-registration.
+*   **History Lost**: Please note that **all transaction history** from before the deletion will not be available for any operational use and cannot be restored upon re-registration.
 
 If you have any issues during this process, please contact our support team.
