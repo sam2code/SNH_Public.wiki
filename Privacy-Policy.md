@@ -186,10 +186,10 @@ Data may be shared:
 ## 8. DATA RETENTION
 
 - Data is retained while an account remains active
-- Users may go offline or mark their account as inactive
+- Businesses may go offline or mark their account as inactive
 
 Upon permanent account deletion:
-- Personal data is deleted or anonymized
+- User's personal data is deleted or anonymized
 - Certain records may be retained where legally required under Indian law
 
 Detailed retention policies:
