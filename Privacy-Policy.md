@@ -42,7 +42,7 @@ We collect information strictly necessary to operate a secure, transaction-enabl
 - Name (individual or business name)
 - **Date of Birth** (individuals – optional)
 - Phone number (India-based)
-- Email address (optional)
+- Email address 
 - Business details
 - Proof of identity of authorized business representatives
 - Proof of business ownership or registration
